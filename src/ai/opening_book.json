@@ -1,0 +1,5 @@
+{
+  "start": ["e4", "d4", "Nf3", "c4"],
+  "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1": ["e4", "d4", "Nf3", "c4"],
+  "rnbqkbnr/pppp1ppp/4p3/8/2P5/5N2/PP1PPPPP/RNBQKB1R b KQkq - 0 2": ["d5","Nf6"]
+}
